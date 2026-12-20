@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./RadioPort.sh</path>
+    <name>RadioPort</name>
+    <desc>Radio online para PortMaster (Smok): búsqueda con Radio Browser, favoritas atómicas en favorites.json, streaming con mpv y metadatos ICY. Python + pygame, mando vía gptokeyb. Necesita Wi-Fi y python3/pygame/mpv del firmware.</desc>
+    <developer>Smok</developer>
+    <publisher>Smok</publisher>
+    <genre>Music Apps</genre>
+    <image>./radioport/cover.png</image>
+  </game>
+</gameList>
