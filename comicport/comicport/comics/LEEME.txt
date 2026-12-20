@@ -1,0 +1,2 @@
+Pon aqui tus comics .cbz / .cbr, o crea ../config.json apuntando
+a tu carpeta (ver README.md de ComicPort).
