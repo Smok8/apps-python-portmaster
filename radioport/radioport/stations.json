@@ -1,0 +1,457 @@
+[
+  {
+    "name": "Los 40",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/Los40.mp3",
+    "tags": "pop hits",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Los 40 Classic",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC.mp3",
+    "tags": "classic hits 80s 90s",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Los 40 Dance",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE.mp3",
+    "tags": "dance edm",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Los 40 Urban",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_URBAN.mp3",
+    "tags": "urban hiphop",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Kiss FM",
+    "url": "https://kissfm.kissfmradio.cires21.com/kissfm.mp3",
+    "tags": "pop rock 80s 90s",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Europa FM",
+    "url": "https://radio-atres-live.ondacero.es/api/livestream-redirect/EFMAAC.aac",
+    "tags": "pop rock",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Hit FM",
+    "url": "https://hitfm.kissfmradio.cires21.com/hitfm.mp3",
+    "tags": "dance pop",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "MegaStar FM",
+    "url": "https://megastar-cope.flumotion.com/playlist.m3u8",
+    "tags": "pop hits",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Cadena 100",
+    "url": "https://cadena100-cope.flumotion.com/chunks.m3u8",
+    "tags": "pop rock",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Cadena Dial",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL.mp3",
+    "tags": "pop español latin",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Dial Baladas",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL_03.mp3",
+    "tags": "baladas pop",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Dial Latino",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL_02.mp3",
+    "tags": "latin reggaeton",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Melodia FM",
+    "url": "https://radio-atres-live.ondacero.es/api/livestream-redirect/MELODIA_FMAAC.aac",
+    "tags": "pop ballads",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Radiolé",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOLE.mp3",
+    "tags": "flamenco copla sevillanas",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "RAC 105",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC105.mp3",
+    "tags": "pop rock catalan",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Rock FM",
+    "url": "https://rockfm-cope.flumotion.com/playlist.m3u8",
+    "tags": "rock classic rock",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Radio 3 RNE",
+    "url": "https://rtvelivestream.rtve.es/rtvesec/rne/rne_r3_main.m3u8",
+    "tags": "indie alternative rock",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "MariskalRock Radio",
+    "url": "https://media.profesionalhosting.com:8047/stream",
+    "tags": "rock metal hard rock",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Loca FM Hard",
+    "url": "https://s2.we4stream.com/listen/loca_hard/live",
+    "tags": "hard rock metal",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Decibelia FM",
+    "url": "https://streaming.shoutcast.com/decibelia",
+    "tags": "rock metal",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Loca FM",
+    "url": "https://s3.we4stream.com:2020/stream/locafm",
+    "tags": "dance edm",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Loca FM Dance",
+    "url": "https://s2.we4stream.com/listen/loca_dance/live",
+    "tags": "dance edm",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Loca FM House",
+    "url": "https://s2.we4stream.com/listen/loca_house/live",
+    "tags": "house",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Loca FM Trance",
+    "url": "https://s2.we4stream.com/listen/loca_trance/live",
+    "tags": "trance",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Loca FM Techno",
+    "url": "https://s2.we4stream.com/listen/loca_techo/live",
+    "tags": "techno",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Loca FM Tech House",
+    "url": "https://s2.we4stream.com/listen/loca_tech_house/live",
+    "tags": "tech house",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Loca FM Melodic House",
+    "url": "https://s2.we4stream.com/listen/loca_melodic_house/live",
+    "tags": "melodic house",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Loca FM Melodic Techno",
+    "url": "https://s2.we4stream.com/listen/loca_melodic_techno/live",
+    "tags": "melodic techno",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Loca FM Big Room",
+    "url": "https://s2.we4stream.com/listen/loca_big_room/live",
+    "tags": "big room edm",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Loca FM Deep House",
+    "url": "https://s2.we4stream.com/listen/loca_deep_house/live",
+    "tags": "deep house",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Loca FM Chill Out",
+    "url": "https://s2.we4stream.com/listen/loca_chill_out/live",
+    "tags": "chill out ambient",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Loca FM Hard Techno",
+    "url": "https://s2.we4stream.com/listen/loca_hard_techno/live",
+    "tags": "hard techno",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Loca FM Drum&Bass",
+    "url": "https://s2.we4stream.com/listen/loca_drum__bass/live",
+    "tags": "drum and bass",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Loca FM Industrial",
+    "url": "https://s2.we4stream.com/listen/loca_industrial/live",
+    "tags": "industrial",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Flaix FM",
+    "url": "https://stream.flaixfm.cat/icecast",
+    "tags": "dance electronic catalan",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Flaixbac",
+    "url": "https://stream.flaixbac.cat/icecast",
+    "tags": "pop dance catalan",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Elite Dance",
+    "url": "https://streaming2.elitecomunicacion.es/proxy/elitedance/stream",
+    "tags": "dance edm",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "MDT Radio Remember",
+    "url": "https://streams1.mdtradio.com:8443/mdtweb",
+    "tags": "remember dance 90s",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "MDT Radio 80s",
+    "url": "https://streams1.mdtradio.com:8443/MDTradio80",
+    "tags": "80s retro",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "MDT Radio 90s",
+    "url": "https://streams1.mdtradio.com:8443/MDTradio90",
+    "tags": "90s retro",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "MDT Radio 2000",
+    "url": "https://streams1.mdtradio.com:8443/MDTradio2000",
+    "tags": "2000s",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Loca FM 80s",
+    "url": "https://s2.we4stream.com/listen/loca_80s/live",
+    "tags": "80s retro",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Loca FM 90s",
+    "url": "https://s2.we4stream.com/listen/loca_90s_/live",
+    "tags": "90s retro",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Loca FM Remember",
+    "url": "https://s2.we4stream.com/listen/loca_remember/live",
+    "tags": "remember dance",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Oldies FM",
+    "url": "https://h3004255.stratoserver.net:8000/oldiesfm",
+    "tags": "oldies classics",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Elite Oldies",
+    "url": "https://streaming2.elitecomunicacion.es/proxy/eliteoldies/stream",
+    "tags": "oldies classics",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Nostalgia FM",
+    "url": "https://azura.abcorp.es/radio/8040/live",
+    "tags": "nostalgia 70s 80s",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "digitalHits FM",
+    "url": "https://dhits.frilab.com:8443/dhits",
+    "tags": "hits dance",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Flamenco Radio",
+    "url": "https://rtva-live-radio.flumotion.com/rtva/flamenco.mp3",
+    "tags": "flamenco",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Canal Fiesta Radio",
+    "url": "https://rtva-live-radio.flumotion.com/rtva/cfr.mp3",
+    "tags": "sevillanas copla",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Elite Love",
+    "url": "https://streaming2.elitecomunicacion.es/proxy/elitelove/stream",
+    "tags": "baladas romantica",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Gozadera FM",
+    "url": "https://azura.abcorp.es/radio/8030/live",
+    "tags": "latin salsa merengue",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Cadena SER",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENASER.mp3",
+    "tags": "noticias generalist",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "COPE",
+    "url": "https://flucast09-h-cloud.flumotion.com/cope/net1.mp3",
+    "tags": "noticias generalist",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Onda Cero",
+    "url": "https://atres-live.ondacero.es/live/ondaceroeventos1/master.m3u8",
+    "tags": "noticias generalist",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Radio Nacional RNE",
+    "url": "https://rtvelivestream.rtve.es/rtvesec/rne/rne_r1_main.m3u8",
+    "tags": "noticias generalist",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Radio 5 RNE",
+    "url": "https://rtvelivestream.rtve.es/rtvesec/rne/rne_r5_madrid_main.m3u8",
+    "tags": "noticias",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "esRadio",
+    "url": "https://libertaddigital-radio-live1.flumotion.com/libertaddigital/ld-live1-high.mp3",
+    "tags": "noticias",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Radio Marca",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOMARCA_NACIONAL.mp3",
+    "tags": "deportes",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Canal Sur Radio",
+    "url": "https://rtva-live-radio.flumotion.com/rtva/csr.mp3",
+    "tags": "generalist andalucia",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Radio Clasica RNE",
+    "url": "https://rtvelivestream.rtve.es/rtvesec/rne/rne_r2_main.m3u8",
+    "tags": "clasica",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "RAC1",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_1.mp3",
+    "tags": "generalist catalan",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Radio Euskadi",
+    "url": "https://multimedia.eitb.eus/live-content/radioeuskadi-hls/master.m3u8",
+    "tags": "generalist euskadi",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "Radio Galega",
+    "url": "https://crtvg-radiogalega-hls.flumotion.cloud/playlist.m3u8",
+    "tags": "generalist galicia",
+    "country": "ES",
+    "bitrate": 0
+  },
+  {
+    "name": "HD Radio - Classic Rock (USA) 128k mp3",
+    "url": "http://hdradioclassicrock-rfritschka.radioca.st/;",
+    "tags": "classic rock",
+    "country": "US",
+    "bitrate": 128
+  }
+]
