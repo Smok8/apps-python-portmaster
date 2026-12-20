@@ -1,0 +1,27 @@
+{
+  "version": 4,
+  "name": "comicport.zip",
+  "items": [
+    "ComicPort.sh",
+    "comicport"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "ComicPort",
+    "porter": [
+      "Smok"
+    ],
+    "desc": "Lector de comics CBZ/CBR para consolas PortMaster: miniaturas de portada, zoom, modo manga y progreso de lectura guardado. Pon tus comics en la carpeta configurada (ver README).",
+    "genres": [],
+    "image": {},
+    "inst": "Listo para usar. Copia tus CBZ/CBR segun el README.",
+    "rtr": true,
+    "runtime": null,
+    "arch": [
+      "aarch64",
+      "x86_64"
+    ],
+    "reqs": [],
+    "availability": "full"
+  }
+}
