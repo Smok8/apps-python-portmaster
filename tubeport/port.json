@@ -1,0 +1,27 @@
+{
+  "version": 4,
+  "name": "tubeport.zip",
+  "items": [
+    "TubePort.sh",
+    "tubeport"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "TubePort",
+    "porter": [
+      "Smok"
+    ],
+    "desc": "Cliente de YouTube para consolas PortMaster: busca con teclado virtual, miniaturas y reproduce con mpv a pantalla completa. yt-dlp se autoactualiza de forma segura (SHA-256 verificado). Necesita Wi-Fi.",
+    "genres": [],
+    "image": {},
+    "inst": "Listo para usar. Necesita Wi-Fi y mpv del firmware.",
+    "rtr": true,
+    "runtime": null,
+    "arch": [
+      "aarch64",
+      "x86_64"
+    ],
+    "reqs": [],
+    "availability": "full"
+  }
+}
