@@ -1,0 +1,28 @@
+{
+  "attr": {
+    "arch": [
+      "aarch64"
+    ],
+    "desc": "Online radio client for PortMaster by Smok. Search stations with Radio Browser, keep favorites, play streams with mpv and see ICY metadata. Python + pygame, gamepad via gptokeyb. Needs Wi-Fi and python3/pygame/mpv in the firmware. Favorites live in radioport/favorites.json (atomic writes with .bak backup); stations.json ships preset stations and is never rewritten.",
+    "genres": [
+      "music",
+      "apps"
+    ],
+    "image": {},
+    "inst": "Ready to run if the firmware provides python3, pygame and mpv. Drop the zip in the PortMaster autoinstall folder and launch PortMaster. D-pad navigate, confirm play, back stop, search/favorite/pause/volume as mapped in radioport/radioport.gptk, Select+Start exit. Check radioport/log.txt if it does not start.",
+    "porter": [
+      "Smok"
+    ],
+    "reqs": [],
+    "rtr": true,
+    "runtime": null,
+    "title": "RadioPort"
+  },
+  "items": [
+    "RadioPort.sh",
+    "radioport"
+  ],
+  "items_opt": [],
+  "name": "radioport.zip",
+  "version": 4
+}
