@@ -1,0 +1,19 @@
+up = up
+down = down
+left = left
+right = right
+
+a = backspace
+b = enter
+
+l1 = pagedown
+r1 = pageup
+
+start = space
+x     = a
+y     = f
+
+guide = ""
+home  = ""
+
+l2 = u
