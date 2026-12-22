@@ -6,6 +6,8 @@
 |---|---|
 | [![Portada](screenshots/cover.png)](screenshots/cover.png) | [![Captura](screenshots/screenshot.png)](screenshots/screenshot.png) |
 
+📦 **Descarga:** [naviport-portmaster-v0.5.0.zip](https://github.com/Smok8/apps-python-portmaster/releases/download/naviport-v0.5.0/naviport-portmaster-v0.5.0.zip) · [release NaviPort v0.5.0](https://github.com/Smok8/apps-python-portmaster/releases/tag/naviport-v0.5.0) — déjalo en `ports/autoinstall`, abre PortMaster y se instala solo.
+
 Cliente [Navidrome](https://www.navidrome.org/)/Subsonic para consolas
 Linux con PortMaster, de **Smok**. Álbumes, artistas, playlists, búsqueda,
 favoritos (star/unstar) y streaming con mpv; las carátulas viven solo en
