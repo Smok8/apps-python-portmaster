@@ -2,9 +2,9 @@
 
 > ⚠️ **Experimental v1.2.0:** versión mejorada aún **sin probar en hardware** (RG40XX H/Knulli). Probada en taller/Oracle; si la pruebas, deja el log. Instalación: zip de la release en `ports/autoinstall`, abrir PortMaster.
 
-![Portada](screenshots/cover.png)
-
-![Captura](screenshots/screenshot.png)
+| Portada | Captura |
+|---|---|
+| [![Portada](screenshots/cover.png)](screenshots/cover.png) | [![Captura](screenshots/screenshot.png)](screenshots/screenshot.png) |
 
 Radio online para consolas Linux con PortMaster, de **Smok**. Busca emisoras
 con [Radio Browser](https://www.radio-browser.info/), guarda tus favoritas
