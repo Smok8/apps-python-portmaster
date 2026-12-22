@@ -6,6 +6,8 @@
 |---|---|
 | [![Portada](screenshots/cover.png)](screenshots/cover.png) | [![Captura](screenshots/screenshot.png)](screenshots/screenshot.png) |
 
+📦 **Descarga:** [tubeport-portmaster-v1.4.0.zip](https://github.com/Smok8/apps-python-portmaster/releases/download/tubeport-v1.4.0/tubeport-portmaster-v1.4.0.zip) · [release TubePort v1.4.0](https://github.com/Smok8/apps-python-portmaster/releases/tag/tubeport-v1.4.0) — déjalo en `ports/autoinstall`, abre PortMaster y se instala solo.
+
 YouTube de bolsillo para tu handheld PortMaster: sin cuenta y sin
 distracciones. Busca con el teclado virtual, navega con miniaturas y
 dale a play; la reproducción la hace **mpv** a pantalla completa.
