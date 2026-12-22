@@ -6,6 +6,8 @@
 |---|---|
 | [![Portada](screenshots/cover.png)](screenshots/cover.png) | [![Captura](screenshots/screenshot.png)](screenshots/screenshot.png) |
 
+📦 **Descarga:** [radioport-portmaster-v1.2.0.zip](https://github.com/Smok8/apps-python-portmaster/releases/download/radioport-v1.2.0/radioport-portmaster-v1.2.0.zip) · [release RadioPort v1.2.0](https://github.com/Smok8/apps-python-portmaster/releases/tag/radioport-v1.2.0) — déjalo en `ports/autoinstall`, abre PortMaster y se instala solo.
+
 Radio online para consolas Linux con PortMaster, de **Smok**. Busca emisoras
 con [Radio Browser](https://www.radio-browser.info/), guarda tus favoritas
 y reproduce los streams con mpv viendo los metadatos ICY (emisora/canción).
