@@ -6,6 +6,8 @@
 |---|---|
 | [![Portada](screenshots/cover.png)](screenshots/cover.png) | [![Captura](screenshots/screenshot.png)](screenshots/screenshot.png) |
 
+📦 **Descarga:** [comicport-portmaster-v1.4.0.zip](https://github.com/Smok8/apps-python-portmaster/releases/download/comicport-v1.4.0/comicport-portmaster-v1.4.0.zip) · [release ComicPort v1.4.0](https://github.com/Smok8/apps-python-portmaster/releases/tag/comicport-v1.4.0) — déjalo en `ports/autoinstall`, abre PortMaster y se instala solo.
+
 Lector de cómics y manga nativo para PortMaster: abre **CBZ** y
 **CBR** desde la consola, con detección del formato real por firma
 mágica (aunque la extensión mienta), miniaturas de portada, cuatro
